@@ -97,3 +97,13 @@ survive termination.
 If any provision of this License is held to be unenforceable, that provision
 shall be modified to the minimum extent necessary to make it enforceable, and
 the remaining provisions shall remain in full force and effect.
+
+9. AI development disclosure
+----------------------------
+This software was developed with the assistance of artificial intelligence:
+the DeepSeek model "deepseek-flash" (provider: deepseek-account), invoked
+through DeepSeek Harness desktop version 0.3.0-rc.2 (FileVersion
+0.3.0-rc.2), during October and December 2026. The copyright holder is the
+human author, anatoyu. This disclosure is for attribution and transparency
+only and does not modify the grants, conditions or prohibitions in this
+License.
