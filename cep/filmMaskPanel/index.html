@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>胶片去色罩</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <div class="top">
+    <span id="docName">未打开文档</span>
+    <button id="btnRefresh" class="mini">刷新</button>
+  </div>
+
+  <div class="pv">
+    <canvas id="cv"></canvas>
+    <div id="hintPv">打开一张胶片扫描件后点「刷新」</div>
+  </div>
+  <div class="pvtag" id="pvtag">悬停=放大镜（放大的是处理后的画面） · 点击=取中性色</div>
+  <canvas id="mag" width="128" height="128"></canvas>
+
+  <div class="sec">
+    <div class="secttl">胶片类型</div>
+    <div class="row">
+      <button id="btnNeg" class="grow on">负片</button>
+      <button id="btnPos" class="grow">反转片（正片）</button>
+    </div>
+    <div class="src" id="modeInfo">负片：反相 + 以橙色片基为白点</div>
+  </div>
+
+  <div class="sec">
+    <div class="secttl" id="secBaseTtl">① 片基色（橙色色罩）</div>
+    <div class="row">
+      <label id="lbBase">片基</label>
+      <input id="inR" class="num" value="199">
+      <input id="inG" class="num" value="133">
+      <input id="inB" class="num" value="77">
+    </div>
+    <div class="row" id="rowBlk" style="display:none">
+      <label id="lbBase2">黑点</label>
+      <input id="iBR" class="num" value="0">
+      <input id="iBG" class="num" value="0">
+      <input id="iBB" class="num" value="0">
+    </div>
+    <div class="row">
+      <button id="btnAuto" class="grow">自动检测</button>
+      <button id="btnSel" class="grow">用选区取样</button>
+    </div>
+    <div class="row">
+      <button id="btnNoBase" class="grow">无片基模式（估算 + 白场补偿）</button>
+    </div>
+    <div class="src" id="srcInfo">来源：—</div>
+  </div>
+
+  <div class="sec">
+    <div class="secttl">② 影调</div>
+    <div class="row"><label class="w">黑场</label><input id="sBlack" type="range" min="0" max="60" value="4"><span id="vBlack" class="val">4</span></div>
+    <div class="row"><label class="w">中间调</label><input id="sGamma" type="range" min="40" max="220" value="100"><span id="vGamma" class="val">1.00</span></div>
+    <div class="row"><label class="w">高光压缩</label><input id="sHigh" type="range" min="0" max="120" value="0"><span id="vHigh" class="val">0</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="secttl">③ 白平衡</div>
+    <div class="row"><label class="w">色温</label><input id="sTemp" type="range" min="-100" max="100" value="0"><span id="vTemp" class="val">0</span></div>
+    <div class="row"><label class="w">色调</label><input id="sTint" type="range" min="-100" max="100" value="0"><span id="vTint" class="val">0</span></div>
+    <div class="row">
+      <button id="btnEye" class="grow">PS 画布取色</button>
+      <button id="btnFg" class="grow">读前景色</button>
+      <button id="btnWbZero" class="grow">归零</button>
+    </div>
+    <div class="src" id="wbInfo">增益 1.00 / 1.00 / 1.00</div>
+  </div>
+
+  <div class="sec actions">
+    <div class="row">
+      <button id="btnApply" class="grow primary">应用到图层</button>
+    </div>
+    <div class="row">
+      <button id="btnTif" class="grow">导出 TIFF</button>
+      <button id="btnJpg" class="grow">导出 JPEG</button>
+    </div>
+  </div>
+
+  <div class="status" id="status">就绪</div>
+</div>
+<script src="panel.js"></script>
+</body>
+</html>

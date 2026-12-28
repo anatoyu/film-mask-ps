@@ -1,0 +1,7 @@
+﻿# 测试产物 / 大文件 / 临时文件
+test/out/
+*.bak
+*.bak-*
+node_modules/
+.DS_Store
+Thumbs.db
