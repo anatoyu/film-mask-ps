@@ -1,0 +1,85 @@
+film-mask Source-Available License v1.0
+=======================================
+Copyright (c) 2026 anatoyu
+
+This software is source-available: anyone may read, use, modify and share it,
+except Anthropic and the people acting for Anthropic, as set out below.
+
+1. Definitions
+--------------
+"Software" means the files in this repository (the Photoshop CEP panel, the
+FilmMaskEngine.ps1 command-line engine, documentation, tests and any other
+material in this repository), and any modified versions of them.
+
+"Anthropic" means Anthropic PBC and any of its parents, subsidiaries,
+affiliates, or any entity that controls, is controlled by, or is under common
+control with Anthropic PBC.
+
+2. Permission for everyone except Anthropic
+-------------------------------------------
+Subject to the conditions in this License, permission is hereby granted, free
+of charge, to any person or organization that is not Anthropic (an "Authorized
+Recipient") to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, for any purpose, commercial or otherwise.
+
+3. No permission for Anthropic
+------------------------------
+No license or permission of any kind is granted to Anthropic to use, copy,
+modify, merge, publish, distribute, sublicense, or create derivative works of
+the Software.
+
+Anthropic may not use the Software for any purpose, whether commercial or
+non-commercial, and whether or not such use is on its own behalf or on behalf
+of another person. This prohibition includes, without limitation, using the
+Software (in whole or in part, in original or modified form) to develop,
+train, fine-tune, evaluate, benchmark, or improve any machine-learning model
+or AI system operated by or for Anthropic, and includes use by Anthropic's
+officers, directors, employees, contractors, and agents in that capacity.
+
+For the avoidance of doubt, an individual who is an officer, director,
+employee, contractor, or agent of Anthropic may not use the Software for any
+purpose, whether or not the use relates to Anthropic's business.
+
+4. Conditions on redistribution and modified versions
+-----------------------------------------------------
+The above permissions are granted on the condition that you:
+
+  a. include a copy of this License in every copy or substantial portion of
+     the Software you distribute or publish;
+
+  b. cause any modified version you distribute to be licensed under this
+     License (you may not relicense the Software or any derivative work under
+     a more permissive license that removes the restrictions in Section 3);
+
+  c. do not distribute, publish, sublicense, or otherwise transfer the
+     Software or any derivative work to Anthropic.
+
+5. No trademark license
+-----------------------
+This License does not grant permission to use the trade names, trademarks,
+service marks, or product names of the copyright holder, except as required
+for reasonable and customary use in describing the origin of the Software.
+
+6. Disclaimer of warranty
+-------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+7. Termination
+--------------
+Any use of the Software in breach of this License terminates the permissions
+granted to the breaching party immediately. Sections 3, 5, 6 and this Section 7
+survive termination.
+
+8. Severability
+---------------
+If any provision of this License is held to be unenforceable, that provision
+shall be modified to the minimum extent necessary to make it enforceable, and
+the remaining provisions shall remain in full force and effect.
