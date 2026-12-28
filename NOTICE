@@ -1,0 +1,25 @@
+film-mask (Photoshop CEP panel + FilmMaskEngine.ps1)
+Copyright (c) 2026 anatoyu
+
+License
+-------
+This repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0).
+The LICENSE file is the official MITNC-1.0 text from
+https://github.com/the-shop/mitnc/blob/v1.0/LICENSE with the copyright line
+changed to "Copyright (c) 2026 anatoyu". See LICENSE for the full terms.
+
+AI development disclosure
+-------------------------
+This software was developed with the assistance of artificial intelligence:
+the DeepSeek model "deepseek-flash" (provider: deepseek-account), invoked
+through DeepSeek Harness desktop version 0.3.0-rc.2 (FileVersion
+0.3.0-rc.2), during October and December 2026. The copyright holder is the
+human author, anatoyu. This disclosure is for attribution and transparency
+only and does not modify the grants, conditions or prohibitions in the
+LICENSE.
+
+Third-party notices
+-------------------
+The MITNC-1.0 license text is Copyright (c) 2026 The Shop and is used under
+the terms offered by that project (replace the copyright notice with your
+own when adopting it).

@@ -3,22 +3,25 @@
 彩色负片扫描件转正片，核心是**去色罩**（去掉橙色 orange mask）。
 现在只有一个形态：**CEP 常驻面板**（旧版 JSX 脚本已退役删除）。
 
-## 许可证：源码开放（Source-Available）
+## 许可证：MIT + NO CLAUDE License（MITNC-1.0）
 
-本仓库采用自定义的 **film-mask Source-Available License v1.0**（见 `LICENSE`）：
-任何人（除下列限制对象外）都可以免费阅读、使用、修改、分发，含商业用途；
-但 **Anthropic PBC 及其母公司、子公司、关联公司，以及其董事、高管、员工、承包商和代理人，
-不得以任何目的使用本软件**（包括用于训练、评估或改进任何 AI 模型）。
-同时**禁止任何人将本软件或其衍生作品（无论原始或修改后的版本）提交给 Claude**——
-包括 Claude、Claude.ai、Claude Code、Claude API 及其任何后继、变体，无论通过网页、API、
-IDE 插件、命令行工具还是自主代理访问，用于代码生成、补全、审查、分析、总结、翻译、
-训练、评估或改进。
+本仓库采用社区许可证 **MIT + NO CLAUDE License（MITNC-1.0）**（见 `LICENSE`；
+正文取自 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)，仅将版权人替换为 `anatoyu`）。
 
-**AI 协助开发披露**：本项目在制作过程中使用了人工智能协助——**DeepSeek 的 `deepseek-flash` 模型**（provider: `deepseek-account`），通过 **DeepSeek Harness 桌面版 0.3.0-rc.2** 调用，开发时间为 2026 年 10 月至 12 月。著作权人为人类作者 anatoyu。此披露仅用于署名与透明，不改变本许可证的任何授权、条件或禁止条款。
+它是在 MIT 式宽松授权的基础上增加了排除条款：
 
-⚠️ 说明：带"禁止特定组织/个人使用"条款的许可证**不符合 OSI 开源定义**
-（开源定义第 5 条禁止歧视个人或团体），因此本许可证属于"源码开放 / source-available"，
-不是 OSI 认可的开源许可证。如果要求严格意义上的开源，就不能保留这条限制。
+- **Anthropic, PBC 及其关联方**，以及代表其行事的董事、高管、员工、承包商和代理人**不在授权范围内**；
+- Anthropic 拥有、运营或控制的**爬虫、抓取器、训练管线、评估工具、模型、产品和服务**——明确点名
+  **Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot** 等——同样被排除；
+- 被排除方不得以任何目的访问、复制、抓取、索引、摄取、训练、微调、蒸馏、评估、生成合成数据或分发本作品；
+- 条款随作品**向下传递**：任何再分发、再许可或衍生作品（含由其派生的数据集、合成语料、权重、基准）必须继续受该排除条款约束；
+- 其余任何个人、公司、研究者和机构仍可免费使用、复制、修改、合并、发布、分发、再许可和出售本作品（含商业用途）。
+
+**AI 协助开发披露**（亦见 `NOTICE`）：本项目在制作过程中使用了人工智能协助——**DeepSeek 的 `deepseek-flash` 模型**（provider: `deepseek-account`），通过 **DeepSeek Harness 桌面版 0.3.0-rc.2** 调用，开发时间为 2026 年 10 月至 12 月。著作权人为人类作者 anatoyu。此披露仅用于署名与透明，不改变本许可证的任何授权、条件或禁止条款。
+
+⚠️ 说明：MITNC-1.0 带有针对特定主体的排除条款，**不符合 OSI 开源定义**
+（开源定义第 5 条禁止歧视个人或团体），因此它属于"源码开放 / source-available"
+（GitHub 会显示为 Other），不是 OSI 认可的开源许可证。如果要求严格意义上的开源，就不能保留这条限制。
 
 ---
 

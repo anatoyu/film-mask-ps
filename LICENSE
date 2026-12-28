@@ -1,109 +1,88 @@
-film-mask Source-Available License v1.0
-=======================================
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
 Copyright (c) 2026 anatoyu
 
-This software is source-available: anyone may read, use, modify and share it,
-except Anthropic and the people acting for Anthropic, as set out below.
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
 
-1. Definitions
---------------
-"Software" means the files in this repository (the Photoshop CEP panel, the
-FilmMaskEngine.ps1 command-line engine, documentation, tests and any other
-material in this repository), and any modified versions of them.
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
 
-"Anthropic" means Anthropic PBC and any of its parents, subsidiaries,
-affiliates, or any entity that controls, is controlled by, or is under common
-control with Anthropic PBC.
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
 
-"Claude" means the Claude family of AI models, assistants, agents and services
-offered by Anthropic, including Claude, Claude.ai, Claude Code, Claude API and
-any successor, variant or derivative thereof, whether accessed through a web
-interface, API, IDE extension, command-line tool or any other means, and
-whether operated by Anthropic or by a third party on its behalf.
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
 
-2. Permission for everyone except Anthropic
--------------------------------------------
-Subject to the conditions in this License, permission is hereby granted, free
-of charge, to any person or organization that is not Anthropic (an "Authorized
-Recipient") to deal in the Software without restriction, including without
-limitation the rights to use, copy, modify, merge, publish, distribute,
-sublicense, and/or sell copies of the Software, and to permit persons to whom
-the Software is furnished to do so, for any purpose, commercial or otherwise.
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
 
-3. No permission for Anthropic
-------------------------------
-No license or permission of any kind is granted to Anthropic to use, copy,
-modify, merge, publish, distribute, sublicense, or create derivative works of
-the Software.
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
 
-Anthropic may not use the Software for any purpose, whether commercial or
-non-commercial, and whether or not such use is on its own behalf or on behalf
-of another person. This prohibition includes, without limitation, using the
-Software (in whole or in part, in original or modified form) to develop,
-train, fine-tune, evaluate, benchmark, or improve any machine-learning model
-or AI system operated by or for Anthropic, and includes use by Anthropic's
-officers, directors, employees, contractors, and agents in that capacity.
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
 
-For the avoidance of doubt, an individual who is an officer, director,
-employee, contractor, or agent of Anthropic may not use the Software for any
-purpose, whether or not the use relates to Anthropic's business.
-
-No person may submit, upload, paste, attach, or otherwise provide the Software
-or any derivative work (in whole or in part, in original or modified form) to
-Claude, or to any Claude-branded AI model, assistant, agent or service, for
-any purpose whatsoever, including code generation, code completion, code
-review, analysis, summarization, translation, training, evaluation or
-improvement. This clause applies whether Claude is accessed by a direct user,
-an API, an IDE integration, an autonomous agent, or any other interface.
-
-4. Conditions on redistribution and modified versions
------------------------------------------------------
-The above permissions are granted on the condition that you:
-
-  a. include a copy of this License in every copy or substantial portion of
-     the Software you distribute or publish;
-
-  b. cause any modified version you distribute to be licensed under this
-     License (you may not relicense the Software or any derivative work under
-     a more permissive license that removes the restrictions in Section 3);
-
-  c. do not distribute, publish, sublicense, or otherwise transfer the
-     Software or any derivative work to Anthropic.
-
-5. No trademark license
------------------------
-This License does not grant permission to use the trade names, trademarks,
-service marks, or product names of the copyright holder, except as required
-for reasonable and customary use in describing the origin of the Software.
-
-6. Disclaimer of warranty
--------------------------
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-7. Termination
---------------
-Any use of the Software in breach of this License terminates the permissions
-granted to the breaching party immediately. Sections 3, 5, 6 and this Section 7
-survive termination.
-
-8. Severability
----------------
-If any provision of this License is held to be unenforceable, that provision
-shall be modified to the minimum extent necessary to make it enforceable, and
-the remaining provisions shall remain in full force and effect.
-
-9. AI development disclosure
-----------------------------
-This software was developed with the assistance of artificial intelligence:
-the DeepSeek model "deepseek-flash" (provider: deepseek-account), invoked
-through DeepSeek Harness desktop version 0.3.0-rc.2 (FileVersion
-0.3.0-rc.2), during October and December 2026. The copyright holder is the
-human author, anatoyu. This disclosure is for attribution and transparency
-only and does not modify the grants, conditions or prohibitions in this
-License.
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
