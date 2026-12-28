@@ -15,6 +15,12 @@ material in this repository), and any modified versions of them.
 affiliates, or any entity that controls, is controlled by, or is under common
 control with Anthropic PBC.
 
+"Claude" means the Claude family of AI models, assistants, agents and services
+offered by Anthropic, including Claude, Claude.ai, Claude Code, Claude API and
+any successor, variant or derivative thereof, whether accessed through a web
+interface, API, IDE extension, command-line tool or any other means, and
+whether operated by Anthropic or by a third party on its behalf.
+
 2. Permission for everyone except Anthropic
 -------------------------------------------
 Subject to the conditions in this License, permission is hereby granted, free
@@ -41,6 +47,14 @@ officers, directors, employees, contractors, and agents in that capacity.
 For the avoidance of doubt, an individual who is an officer, director,
 employee, contractor, or agent of Anthropic may not use the Software for any
 purpose, whether or not the use relates to Anthropic's business.
+
+No person may submit, upload, paste, attach, or otherwise provide the Software
+or any derivative work (in whole or in part, in original or modified form) to
+Claude, or to any Claude-branded AI model, assistant, agent or service, for
+any purpose whatsoever, including code generation, code completion, code
+review, analysis, summarization, translation, training, evaluation or
+improvement. This clause applies whether Claude is accessed by a direct user,
+an API, an IDE integration, an autonomous agent, or any other interface.
 
 4. Conditions on redistribution and modified versions
 -----------------------------------------------------
